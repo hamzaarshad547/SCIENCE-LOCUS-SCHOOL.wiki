@@ -1,0 +1,1 @@
+Welcome to the SCIENCE-LOCUS-SCHOOL wiki! Thanks for joining us enter email name and father name mother name and submit it
